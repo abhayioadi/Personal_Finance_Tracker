@@ -89,7 +89,7 @@ The UI has been upgraded into a cleaner dashboard layout.
 Personal Finance Tracker/
 ├── lib/
 │   └── sqlite-jdbc-3.46.1.3.jar
-├── out/
+├── bin/
 │   └── compiled .class files
 ├── src/
 │   ├── DatabaseConnection.java
@@ -254,7 +254,7 @@ The requested `MenuGUI` requirements are implemented:
 ### Option 2: Using `javac` directly
 
 ```powershell
-javac -cp "lib\sqlite-jdbc-3.46.1.3.jar" -d out src\*.java
+javac -cp "lib\sqlite-jdbc-3.46.1.3.jar" -d bin src\*.java
 ```
 
 ## 12. Run Instructions
@@ -268,7 +268,7 @@ javac -cp "lib\sqlite-jdbc-3.46.1.3.jar" -d out src\*.java
 ### Manual run command
 
 ```powershell
-java -cp "out;lib\sqlite-jdbc-3.46.1.3.jar" PersonalFinanceTrackerApp
+java -cp "bin;lib\sqlite-jdbc-3.46.1.3.jar" PersonalFinanceTrackerApp
 ```
 
 ## 13. External Dependency
